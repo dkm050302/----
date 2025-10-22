@@ -337,7 +337,7 @@ def main():
     print("=== 训练参数优化系统 ===")
     
     # 初始化优化器
-    optimizer = WorkoutOptimizer('data(BCHI).csv')
+    optimizer = WorkoutOptimizer('data(BCHI)_corrected.csv')
     
     # 加载和预处理数据
     df = optimizer.load_and_preprocess_data()

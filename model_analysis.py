@@ -13,7 +13,7 @@ def analyze_model_performance():
     print("=== 模型性能指标分析 ===\n")
     
     # 加载数据
-    df = pd.read_csv('data(BCHI).csv')
+    df = pd.read_csv('data(BCHI)_corrected.csv')
     print(f"数据形状: {df.shape}")
     
     # 计算综合评分

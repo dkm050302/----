@@ -431,7 +431,7 @@ def main():
     """主函数"""
     try:
         # 初始化优化器
-        optimizer = EnhancedInteractiveWorkoutOptimizer('data(BCHI).csv')
+        optimizer = EnhancedInteractiveWorkoutOptimizer('data(BCHI)_corrected.csv')
         
         # 加载和预处理数据
         df = optimizer.load_and_preprocess_data()

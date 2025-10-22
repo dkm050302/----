@@ -393,7 +393,7 @@ def main():
     print("使用启发式优化算法 + 回归模型目标函数 + 约束处理")
     
     # 初始化优化器
-    optimizer = EnhancedWorkoutOptimizer('data(BCHI).csv')
+    optimizer = EnhancedWorkoutOptimizer('data(BCHI)_corrected.csv')
     
     # 加载和预处理数据
     df = optimizer.load_and_preprocess_data()
